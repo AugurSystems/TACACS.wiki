@@ -4,4 +4,4 @@ The client has been tested with commercial servers from TACACS.net and Cisco ACS
 
 This Java library was developed to integrate TACACS+ for authentication/authorization in our commercial TrapStation product (a fancy SNMP trap forwarder).  We hope open-sourcing this code will aid TACACS+ integrations in other Java-based products.
 
-See /docs/README.md for more information.
+See [/docs/README.md](/janicki/TACACS/blob/master/docs/README.md) for more information.
