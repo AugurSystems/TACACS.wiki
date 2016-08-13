@@ -2,6 +2,6 @@ This TACACS+ Java library codes/decodes all client and server packet types, and 
 
 The client has been tested with commercial servers from TACACS.net and Cisco ACS.  And the built-in skeleton was the initial test server.
 
-This Java library was developed to integrate TACACS+ for authentication/authorization in our commercial TrapStation product (a fancy SNMP trap forwarder).  We hope open-sourcing this code will aid TACACS+ integrations in other Java-based products.
+This Java library was developed to integrate TACACS+ for authentication/authorization in our commercial [TrapStation](http://www.augur.com/)<sup>TM</sup> product &mdash; a fancy SNMP trap forwarder.  We hope open-sourcing this code will aid TACACS+ integrations in other Java-based products.
 
 See [/docs/README.md](/janicki/TACACS/blob/master/docs/README.md) for more information.
